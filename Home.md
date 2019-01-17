@@ -1,1 +1,1 @@
-![alt](12.png)
+![](https://github.com/pawankparmar/assets/blob/master/12.png)
